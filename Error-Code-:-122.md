@@ -1,0 +1,1 @@
+This error happens when u dont have a name filled out
