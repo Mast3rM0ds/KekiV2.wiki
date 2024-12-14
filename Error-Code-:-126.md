@@ -1,0 +1,1 @@
+The error code 126 stands for bad characters being used every error with 1 starting is common
